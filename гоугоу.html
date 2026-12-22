@@ -1,0 +1,1035 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>somewhere online</title>
+    <link rel="stylesheet" href="./гоугоу.css">
+</head>
+
+<body>
+
+    <!-- ИНФОРМАЦИОННАЯ ПОЛОСКА -->
+    <div class="info-bar">
+        <span>✦ РАДА ТЕБЯ ВИДЕТЬ ✦</span>
+        <span>ЭТО МОЙ МАЛЕНЬКИЙ УГОЛОК ИНТЕРНЕТА</span>
+        <span>ЗДЕСЬ МОЖНО ЗАДЕРЖАТЬСЯ</span>
+    </div>
+
+    <!-- ШАПКА САЙТА -->
+    <header>
+        <h1 class="site-title">somewhere online</h1>
+
+        <p class="site-subtitle">
+            личный дневник / цифровой архив
+        </p>
+
+        <div class="site-info">
+            <span>СТАТУС: В СЕТИ</span>
+            <span>С 2026 ГОДА</span>
+        </div>
+    </header>
+
+    <!-- НАВИГАЦИЯ -->
+    <nav>
+        <a href="#home">главная</a>
+        <a href="#music">музыка</a>
+        <a href="#gallery">фотографии</a>
+        <a href="#diary">дневник</a>
+        <a href="#collections">коллекции</a>
+    </nav>
+
+    <!-- ОСНОВНОЕ СОДЕРЖИМОЕ -->
+    <main id="home">
+
+        <!-- СЛУЧАЙНАЯ ЗАМЕТКА -->
+        <section class="random-note">
+
+            <div class="note-label">
+                ✦ НЕБОЛЬШАЯ МЫСЛЬ ✦
+            </div>
+
+            <p id="random-text">
+                Может быть, ты не случайно попал на эту страницу.
+            </p>
+
+            <button type="button" onclick="changeNote()">
+                ещё одна мысль ↻
+            </button>
+
+        </section>
+
+        <!-- МУЗЫКА И ФОТОГРАФИИ -->
+        <div class="media-layout">
+
+            <!-- МУЗЫКА -->
+            <section id="music">
+
+                <h2>МОЯ МУЗЫКА</h2>
+
+                <!-- ПЕРВЫЙ ПЛЕЕР -->
+                <div class="music-player">
+
+                    <div class="album-cover">
+                        <img src="images/обл.png" alt="Обложка песни">
+                    </div>
+
+                    <div class="player-details">
+
+                        <div class="player-info">
+                            <h3>Моя маленькая дрянь</h3>
+                            <p>Свидетельство о смерти</p>
+                        </div>
+
+                        <div class="progress-container">
+
+                            <input
+                                type="range"
+                                class="progress"
+                                min="0"
+                                max="100"
+                                value="0"
+                            >
+
+                            <div class="player-time">
+                                <span class="current-time">0:00</span>
+                                <span class="duration">0:00</span>
+                            </div>
+
+                        </div>
+
+                        <div class="player-bottom">
+
+                            <div class="player-controls">
+                                <button
+                                    type="button"
+                                    class="play-button"
+                                    aria-label="Воспроизвести или остановить"
+                                >
+                                    ▶
+                                </button>
+                            </div>
+
+                            <div class="volume-container">
+                                <span>ГРОМКОСТЬ</span>
+
+                                <input
+                                    type="range"
+                                    class="volume"
+                                    min="0"
+                                    max="1"
+                                    step="0.01"
+                                    value="0.7"
+                                >
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <audio class="audio-player" preload="metadata">
+                        <source
+                            src="music/свидетельство_о_смерти_Моя_маленькая_дрянь.mp3"
+                            type="audio/mpeg"
+                        >
+                        Твой браузер не поддерживает аудиоплеер.
+                    </audio>
+
+                </div>
+
+
+                <!-- ВТОРОЙ ПЛЕЕР -->
+                <div class="music-player">
+
+                    <div class="album-cover">
+                        <img src="images/обл2.png" alt="Обложка песни Кладбище самолётов">
+                    </div>
+
+                    <div class="player-details">
+
+                        <div class="player-info">
+                            <h3>Кладбище самолётов</h3>
+                            <p>Валентин Стрыкало</p>
+                        </div>
+
+                        <div class="progress-container">
+
+                            <input
+                                type="range"
+                                class="progress"
+                                min="0"
+                                max="100"
+                                value="0"
+                            >
+
+                            <div class="player-time">
+                                <span class="current-time">0:00</span>
+                                <span class="duration">0:00</span>
+                            </div>
+
+                        </div>
+
+                        <div class="player-bottom">
+
+                            <div class="player-controls">
+                                <button
+                                    type="button"
+                                    class="play-button"
+                                    aria-label="Воспроизвести или остановить"
+                                >
+                                    ▶
+                                </button>
+                            </div>
+
+                            <div class="volume-container">
+                                <span>ГРОМКОСТЬ</span>
+
+                                <input
+                                    type="range"
+                                    class="volume"
+                                    min="0"
+                                    max="1"
+                                    step="0.01"
+                                    value="0.7"
+                                >
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <audio class="audio-player" preload="metadata">
+                        <source
+                            src="music/Валентин_Стрыкало_Кладбище_самолётов.mp3"
+                            type="audio/mpeg"
+                        >
+                        Твой браузер не поддерживает аудиоплеер.
+                    </audio>
+
+                </div>
+
+            </section>
+
+
+            <!-- ФОТОГРАФИИ -->
+            <section id="gallery">
+
+                <h2>ФОТОГРАФИИ</h2>
+
+                <p>
+                    Маленькие моменты, которые почему-то захотелось
+                    сохранить.
+                </p>
+
+                <div class="gallery">
+                    <img src="images/gallery/1.jpg" alt="Фотография 1">
+                    <img src="images/gallery/2.jpg" alt="Фотография 2">
+                    <img src="images/gallery/3.jpg" alt="Фотография 3">
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- ДНЕВНИК -->
+        <section id="diary">
+
+            <h2>МОЙ ДНЕВНИК</h2>
+
+            <p class="diary-intro">
+                Личные мысли, воспоминания и всё, что хочется оставить здесь.
+                Эта страница принадлежит только мне.
+            </p>
+
+            <div class="diary-form">
+
+                <div class="diary-form-label">
+                    ✦ НОВАЯ ЗАПИСЬ ✦
+                </div>
+
+                <label for="diary-title">ЗАГОЛОВОК</label>
+
+                <input
+                    type="text"
+                    id="diary-title"
+                    placeholder="О чём сегодня хочется написать?"
+                    maxlength="100"
+                >
+
+                <label for="diary-text">ТВОИ МЫСЛИ</label>
+
+                <textarea
+                    id="diary-text"
+                    placeholder="Начни писать здесь..."
+                    rows="8"
+                ></textarea>
+
+                <button type="button" onclick="saveDiaryEntry()">
+                    СОХРАНИТЬ ЗАПИСЬ ✦
+                </button>
+
+                <p class="diary-hint">
+                    Записи сохраняются в памяти этого браузера.
+                </p>
+
+            </div>
+
+            <div class="diary-archive">
+
+                <div class="diary-archive-title">
+                    <h3>МОЙ АРХИВ</h3>
+                    <span id="diary-count">0 записей</span>
+                </div>
+
+                <div id="diary-entries">
+                    <div class="diary-empty">
+                        Здесь пока тихо...
+                        Возможно, первая запись появится совсем скоро.
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- МОИ КОЛЛЕКЦИИ -->
+        <section id="collections">
+
+            <h2>МОИ КОЛЛЕКЦИИ</h2>
+
+            <p>
+                Маленькие находки, фотографии и моменты,
+                которые хочется сохранить.
+            </p>
+
+            <div class="collection-form">
+
+                <div class="collection-label">
+                    ✦ ДОБАВИТЬ НОВУЮ ФОТОГРАФИЮ ✦
+                </div>
+
+                <label for="collection-photo">
+                    ВЫБЕРИ ФОТОГРАФИЮ
+                </label>
+
+                <input
+                    type="file"
+                    id="collection-photo"
+                    accept="image/*"
+                >
+
+                <label for="collection-caption">
+                    ПОДПИСЬ К ФОТОГРАФИИ
+                </label>
+
+                <input
+                    type="text"
+                    id="collection-caption"
+                    placeholder="Например: один хороший день..."
+                    maxlength="100"
+                >
+
+                <button type="button" onclick="addCollectionPhoto()">
+                    ДОБАВИТЬ В АРХИВ ✦
+                </button>
+
+                <p class="collection-hint">
+                    Фотографии сохраняются только в этом браузере.
+                </p>
+
+            </div>
+
+            <div class="collection-gallery">
+
+                <div class="collection-gallery-heading">
+                    <h3>МОИ ФОТОГРАФИИ</h3>
+                    <span id="collection-count">0 фотографий</span>
+                </div>
+
+                <div id="collection-photos" class="collection-photos">
+                    <div class="collection-empty">
+                        Здесь пока нет фотографий...
+                        Самое время добавить первую ♡
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <p>© 2026 · где-то в интернете</p>
+        <p>♡</p>
+    </footer>
+
+
+    <!-- ОКНО ПРОСМОТРА ФОТОГРАФИИ -->
+    <div id="photo-viewer" class="photo-viewer">
+
+        <button
+            type="button"
+            class="photo-viewer-close"
+            onclick="closePhotoViewer()"
+            aria-label="Закрыть фотографию"
+        >
+            ×
+        </button>
+
+        <img id="viewer-image" src="" alt="Большая фотография">
+        <p id="viewer-caption"></p>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // ==============================
+        // СЛУЧАЙНЫЕ ЗАМЕТКИ
+        // ==============================
+
+        const notes = [
+            "Может быть, ты не случайно попал на эту страницу.",
+            "Где-то сейчас кто-то проживает свой самый обычный день.",
+            "Интернет раньше казался целым приключением.",
+            "Иногда хочется просто остановить время.",
+            "Интересно, кто-нибудь ещё найдёт это место?",
+            "Обычные дни тоже заслуживают того, чтобы их запомнили.",
+            "Маленький кусочек моей жизни, сохранённый здесь.",
+            "Где-то между вчера и завтра.",
+            "Спасибо, что заглянул.",
+            "Пусть сегодня случится что-нибудь хорошее."
+        ];
+
+        function changeNote() {
+
+            const randomIndex =
+                Math.floor(Math.random() * notes.length);
+
+            document.getElementById("random-text").textContent =
+                notes[randomIndex];
+
+        }
+
+
+        // ==============================
+        // МУЗЫКАЛЬНЫЕ ПЛЕЕРЫ
+        // ==============================
+
+        const musicPlayers =
+            document.querySelectorAll(".music-player");
+
+        musicPlayers.forEach(function(player) {
+
+            const audio =
+                player.querySelector(".audio-player");
+
+            const playButton =
+                player.querySelector(".play-button");
+
+            const progress =
+                player.querySelector(".progress");
+
+            const volume =
+                player.querySelector(".volume");
+
+
+            // ВОСПРОИЗВЕДЕНИЕ И ПАУЗА
+
+            playButton.addEventListener("click", function() {
+
+                if (audio.paused) {
+
+                    // Останавливаем остальные песни
+                    musicPlayers.forEach(function(otherPlayer) {
+
+                        const otherAudio =
+                            otherPlayer.querySelector(".audio-player");
+
+                        if (otherAudio !== audio) {
+                            otherAudio.pause();
+                        }
+
+                    });
+
+                    audio.play().catch(function() {
+                        alert("Не удалось воспроизвести песню. Проверь название файла и его расположение.");
+                    });
+
+                } else {
+
+                    audio.pause();
+
+                }
+
+            });
+
+
+            // ИЗМЕНЕНИЕ КНОПКИ
+
+            audio.addEventListener("play", function() {
+                playButton.textContent = "Ⅱ";
+            });
+
+            audio.addEventListener("pause", function() {
+                playButton.textContent = "▶";
+            });
+
+            audio.addEventListener("ended", function() {
+                playButton.textContent = "▶";
+                progress.value = 0;
+            });
+
+
+            // ПРОДОЛЖИТЕЛЬНОСТЬ ПЕСНИ
+
+            audio.addEventListener("loadedmetadata", function() {
+
+                player.querySelector(".duration").textContent =
+                    formatTime(audio.duration);
+
+            });
+
+
+            // ТЕКУЩЕЕ ВРЕМЯ И ПОЛОСКА ВОСПРОИЗВЕДЕНИЯ
+
+            audio.addEventListener("timeupdate", function() {
+
+                if (audio.duration) {
+
+                    progress.value =
+                        (audio.currentTime / audio.duration) * 100;
+
+                    player.querySelector(".current-time").textContent =
+                        formatTime(audio.currentTime);
+
+                }
+
+            });
+
+
+            // ПЕРЕМОТКА
+
+            progress.addEventListener("input", function() {
+
+                if (audio.duration) {
+
+                    audio.currentTime =
+                        (progress.value / 100) * audio.duration;
+
+                }
+
+            });
+
+
+            // ГРОМКОСТЬ
+
+            volume.addEventListener("input", function() {
+                audio.volume = volume.value;
+            });
+
+            audio.volume = 0.7;
+
+        });
+
+
+        // ПЕРЕВОД ВРЕМЕНИ В ФОРМАТ МИНУТЫ:СЕКУНДЫ
+
+        function formatTime(seconds) {
+
+            if (!Number.isFinite(seconds)) {
+                return "0:00";
+            }
+
+            const minutes =
+                Math.floor(seconds / 60);
+
+            const remainingSeconds =
+                Math.floor(seconds % 60).toString().padStart(2, "0");
+
+            return minutes + ":" + remainingSeconds;
+
+        }
+
+
+        // ==============================
+        // ЛИЧНЫЙ ДНЕВНИК
+        // ==============================
+
+        let diaryEntries = JSON.parse(
+            localStorage.getItem("myPersonalDiary") || "[]"
+        );
+
+        function saveDiaryEntry() {
+
+            const titleInput =
+                document.getElementById("diary-title");
+
+            const textInput =
+                document.getElementById("diary-text");
+
+            const title = titleInput.value.trim();
+            const text = textInput.value.trim();
+
+            if (title === "" || text === "") {
+                alert("Сначала напиши заголовок и саму запись!");
+                return;
+            }
+
+            const newEntry = {
+
+                id: Date.now(),
+                title: title,
+                text: text,
+
+                date: new Date().toLocaleString("ru-RU", {
+                    day: "numeric",
+                    month: "long",
+                    year: "numeric",
+                    hour: "2-digit",
+                    minute: "2-digit"
+                })
+
+            };
+
+            diaryEntries.unshift(newEntry);
+
+            localStorage.setItem(
+                "myPersonalDiary",
+                JSON.stringify(diaryEntries)
+            );
+
+            titleInput.value = "";
+            textInput.value = "";
+
+            showDiaryEntries();
+
+        }
+
+
+        function showDiaryEntries() {
+
+            const container =
+                document.getElementById("diary-entries");
+
+            const count =
+                document.getElementById("diary-count");
+
+            container.innerHTML = "";
+
+            count.textContent =
+                diaryEntries.length + " записей";
+
+            if (diaryEntries.length === 0) {
+
+                container.innerHTML = `
+                    <div class="diary-empty">
+                        Здесь пока тихо...
+                        Возможно, первая запись появится совсем скоро.
+                    </div>
+                `;
+
+                return;
+
+            }
+
+            diaryEntries.forEach(function(entry, index) {
+
+                const article =
+                    document.createElement("article");
+
+                article.className = "diary-entry";
+
+
+                const heading =
+                    document.createElement("h3");
+
+                heading.textContent =
+                    "Запись № " +
+                    String(diaryEntries.length - index).padStart(3, "0") +
+                    " — " + entry.title;
+
+
+                const date =
+                    document.createElement("p");
+
+                date.className = "entry-date";
+                date.textContent = entry.date;
+
+
+                const content =
+                    document.createElement("p");
+
+                content.className = "diary-content";
+                content.textContent = entry.text;
+
+
+                const deleteButton =
+                    document.createElement("button");
+
+                deleteButton.className = "diary-delete";
+                deleteButton.textContent = "удалить запись";
+
+                deleteButton.addEventListener("click", function() {
+                    deleteDiaryEntry(entry.id);
+                });
+
+
+                article.appendChild(heading);
+                article.appendChild(date);
+                article.appendChild(content);
+                article.appendChild(deleteButton);
+
+                container.appendChild(article);
+
+            });
+
+        }
+
+
+        function deleteDiaryEntry(id) {
+
+            const confirmed = confirm(
+                "Ты действительно хочешь удалить эту запись?"
+            );
+
+            if (!confirmed) {
+                return;
+            }
+
+            diaryEntries = diaryEntries.filter(function(entry) {
+                return entry.id !== id;
+            });
+
+            localStorage.setItem(
+                "myPersonalDiary",
+                JSON.stringify(diaryEntries)
+            );
+
+            showDiaryEntries();
+
+        }
+
+        showDiaryEntries();
+
+
+        // ==============================
+        // МОИ КОЛЛЕКЦИИ
+        // ==============================
+
+        let collectionDatabase;
+
+        const databaseRequest = indexedDB.open(
+            "MyPersonalCollections",
+            1
+        );
+
+        databaseRequest.onupgradeneeded = function(event) {
+
+            const database = event.target.result;
+
+            database.createObjectStore("photos", {
+                keyPath: "id",
+                autoIncrement: true
+            });
+
+        };
+
+
+        databaseRequest.onsuccess = function(event) {
+
+            collectionDatabase = event.target.result;
+
+            showCollectionPhotos();
+
+        };
+
+
+        databaseRequest.onerror = function() {
+            alert("Не удалось открыть хранилище фотографий.");
+        };
+
+
+        // ДОБАВЛЕНИЕ ФОТОГРАФИИ
+
+        function addCollectionPhoto() {
+
+            const photoInput =
+                document.getElementById("collection-photo");
+
+            const captionInput =
+                document.getElementById("collection-caption");
+
+            const file = photoInput.files[0];
+            const caption = captionInput.value.trim();
+
+            if (!file) {
+                alert("Сначала выбери фотографию!");
+                return;
+            }
+
+            if (!file.type.startsWith("image/")) {
+                alert("Пожалуйста, выбери изображение.");
+                return;
+            }
+
+            if (file.size > 10 * 1024 * 1024) {
+                alert("Фотография слишком большая. Максимум — 10 МБ.");
+                return;
+            }
+
+            if (!collectionDatabase) {
+                alert("Хранилище ещё загружается. Попробуй немного позже.");
+                return;
+            }
+
+            const photo = {
+
+                image: file,
+                caption: caption || "Без названия",
+                date: new Date().toLocaleDateString("ru-RU")
+
+            };
+
+            const transaction =
+                collectionDatabase.transaction("photos", "readwrite");
+
+            const store =
+                transaction.objectStore("photos");
+
+            store.add(photo);
+
+            transaction.oncomplete = function() {
+
+                photoInput.value = "";
+                captionInput.value = "";
+
+                showCollectionPhotos();
+
+            };
+
+            transaction.onerror = function() {
+                alert("Не удалось сохранить фотографию.");
+            };
+
+        }
+
+
+        // ПОКАЗ ФОТОГРАФИЙ
+
+        function showCollectionPhotos() {
+
+            if (!collectionDatabase) {
+                return;
+            }
+
+            const container =
+                document.getElementById("collection-photos");
+
+            const count =
+                document.getElementById("collection-count");
+
+            const transaction =
+                collectionDatabase.transaction("photos", "readonly");
+
+            const store =
+                transaction.objectStore("photos");
+
+            const request = store.getAll();
+
+            request.onsuccess = function() {
+
+                const photos = request.result;
+
+                container.innerHTML = "";
+
+                count.textContent =
+                    photos.length + " фотографий";
+
+                if (photos.length === 0) {
+
+                    container.innerHTML = `
+                        <div class="collection-empty">
+                            Здесь пока нет фотографий...
+                            Самое время добавить первую ♡
+                        </div>
+                    `;
+
+                    return;
+
+                }
+
+                photos.forEach(function(photo) {
+
+                    const card =
+                        document.createElement("div");
+
+                    card.className = "collection-photo-card";
+
+
+                    const image =
+                        document.createElement("img");
+
+                    image.src =
+                        URL.createObjectURL(photo.image);
+
+                    image.alt = photo.caption;
+
+                    image.addEventListener("click", function() {
+                        openPhotoViewer(photo.image, photo.caption);
+                    });
+
+
+                    const caption =
+                        document.createElement("p");
+
+                    caption.className = "collection-photo-caption";
+                    caption.textContent = photo.caption;
+
+
+                    const date =
+                        document.createElement("span");
+
+                    date.className = "collection-photo-date";
+                    date.textContent = photo.date;
+
+
+                    const deleteButton =
+                        document.createElement("button");
+
+                    deleteButton.className = "collection-photo-delete";
+                    deleteButton.textContent = "удалить";
+
+                    deleteButton.addEventListener("click", function() {
+                        deleteCollectionPhoto(photo.id);
+                    });
+
+
+                    card.appendChild(image);
+                    card.appendChild(caption);
+                    card.appendChild(date);
+                    card.appendChild(deleteButton);
+
+                    container.appendChild(card);
+
+                });
+
+            };
+
+        }
+
+
+        // УДАЛЕНИЕ ФОТОГРАФИИ
+
+        function deleteCollectionPhoto(id) {
+
+            const confirmed = confirm(
+                "Удалить эту фотографию из коллекции?"
+            );
+
+            if (!confirmed) {
+                return;
+            }
+
+            const transaction =
+                collectionDatabase.transaction("photos", "readwrite");
+
+            const store =
+                transaction.objectStore("photos");
+
+            store.delete(id);
+
+            transaction.oncomplete = function() {
+                showCollectionPhotos();
+            };
+
+        }
+
+
+        // ==============================
+        // ПРОСМОТР ФОТОГРАФИЙ
+        // ==============================
+
+        let currentViewerUrl = null;
+
+        function openPhotoViewer(photoFile, caption) {
+
+            const viewer =
+                document.getElementById("photo-viewer");
+
+            const viewerImage =
+                document.getElementById("viewer-image");
+
+            const viewerCaption =
+                document.getElementById("viewer-caption");
+
+            if (currentViewerUrl) {
+                URL.revokeObjectURL(currentViewerUrl);
+            }
+
+            currentViewerUrl =
+                URL.createObjectURL(photoFile);
+
+            viewerImage.src = currentViewerUrl;
+            viewerCaption.textContent = caption;
+
+            viewer.classList.add("active");
+
+        }
+
+
+        function closePhotoViewer() {
+
+            const viewer =
+                document.getElementById("photo-viewer");
+
+            const viewerImage =
+                document.getElementById("viewer-image");
+
+            viewer.classList.remove("active");
+
+            viewerImage.src = "";
+
+            if (currentViewerUrl) {
+
+                URL.revokeObjectURL(currentViewerUrl);
+
+                currentViewerUrl = null;
+
+            }
+
+        }
+
+
+        document.getElementById("photo-viewer").addEventListener(
+            "click",
+            function(event) {
+
+                if (event.target === this) {
+                    closePhotoViewer();
+                }
+
+            }
+        );
+
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+                closePhotoViewer();
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

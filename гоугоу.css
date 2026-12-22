@@ -1,0 +1,1084 @@
+/* ==============================
+   1. ОБЩИЕ НАСТРОЙКИ
+============================== */
+
+:root {
+    --dark: #101a29;
+    --blue: #29445f;
+    --light-blue: #526d87;
+    --text: #e1e7ed;
+    --muted: #a8b5c3;
+    --yellow: #d8b66a;
+    --border: rgba(216, 182, 106, 0.35);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--dark);
+    background-image: url("./загружено.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: var(--text);
+    font-family: Georgia, serif;
+    line-height: 1.6;
+
+    min-height: 100vh;
+    padding: 30px 20px;
+}
+
+
+/* ==============================
+   2. ИНФОРМАЦИОННАЯ ПОЛОСКА
+============================== */
+
+.info-bar {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px 15px;
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    background-color: rgba(16, 26, 41, 0.85);
+    border: 1px solid var(--border);
+
+    color: var(--yellow);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.info-bar span {
+    color: var(--yellow);
+}
+
+
+/* ==============================
+   3. ШАПКА САЙТА
+============================== */
+
+header {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 22px 30px;
+    text-align: left;
+
+    background-color: rgba(16, 26, 41, 0.85);
+    border: 1px solid var(--border);
+    border-top: none;
+}
+
+.site-title {
+    color: var(--yellow);
+    font-size: 34px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-bottom: 3px;
+}
+
+.site-subtitle {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.site-info {
+    display: flex;
+    justify-content: flex-start;
+    gap: 25px;
+
+    margin-top: 13px;
+
+    color: var(--yellow);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.site-info span {
+    color: var(--yellow);
+}
+
+/* ==============================
+   4. НАВИГАЦИЯ
+============================== */
+
+nav {
+    max-width: 1100px;
+    margin: 0px auto 15px;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    background-color: rgba(16, 26, 41, 0.9);
+    border: 1px solid var(--border);
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--yellow);
+}
+
+
+/* ==============================
+   5. ОСНОВНОЕ СОДЕРЖИМОЕ
+============================== */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 25px;
+    padding: 30px;
+
+    background-color: rgba(16, 26, 41, 0.88);
+    border: 1px solid var(--border);
+}
+
+section h2 {
+    color: var(--yellow);
+    font-size: 19px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+section p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+
+/* ==============================
+   6. СЛУЧАЙНАЯ ЗАМЕТКА
+============================== */
+
+.random-note {
+    text-align: center;
+    background-color: rgba(16, 26, 41, 0.9);
+}
+
+.note-label {
+    color: var(--yellow);
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.random-note p {
+    color: #d9e0e8;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.random-note button {
+    padding: 9px 18px;
+
+    background-color: transparent;
+    border: 1px solid var(--yellow);
+
+    color: var(--yellow);
+    font-family: Georgia, serif;
+    font-size: 12px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.random-note button:hover {
+    background-color: var(--yellow);
+    color: var(--dark);
+}
+
+
+/* ==============================
+   7. МУЗЫКА И ФОТОГРАФИИ
+============================== */
+
+.media-layout {
+    max-width: 1100px;
+    margin: 0 auto 25px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+    align-items: stretch;
+}
+
+.media-layout section {
+    margin-bottom: 0;
+    min-width: 0;
+}
+
+.media-layout .gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.media-layout .gallery img {
+    width: 100%;
+    min-width: 0;
+    height: 140px;
+    object-fit: cover;
+}
+
+.media-layout .gallery img:last-child {
+    grid-column: 1 / -1;
+}
+
+
+/* ==============================
+   8. ФОТОГРАФИИ
+============================== */
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 30%;
+    min-width: 180px;
+    height: 180px;
+
+    object-fit: cover;
+
+    border: 1px solid var(--border);
+    filter: brightness(0.85);
+
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    filter: brightness(1);
+    transform: scale(1.03);
+}
+
+
+/* ==============================
+   9. МУЗЫКАЛЬНЫЙ ПЛЕЕР
+============================== */
+
+.music-player {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+    gap: 15px;
+
+    padding: 15px;
+    margin-top: 20px;
+
+    background-color: rgba(41, 68, 95, 0.45);
+    border: 1px solid var(--border);
+
+    align-items: center;
+}
+
+
+/* ОБЛОЖКА */
+
+.album-cover {
+    width: 100px;
+    height: 100px;
+
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.album-cover img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+/* ИНФОРМАЦИЯ О ПЕСНЕ */
+
+.player-details {
+    min-width: 0;
+}
+
+.player-info {
+    margin-bottom: 12px;
+}
+
+.player-info h3 {
+    color: var(--yellow);
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 3px;
+}
+
+.player-info p {
+    color: var(--muted);
+    font-size: 11px;
+    margin-bottom: 0;
+}
+
+
+/* ПРОГРЕСС ПЕСНИ */
+
+.progress-container {
+    margin-bottom: 10px;
+}
+
+.progress-container input {
+    width: 100%;
+    accent-color: var(--yellow);
+    cursor: pointer;
+}
+
+.player-time {
+    display: flex;
+    justify-content: space-between;
+
+    color: var(--muted);
+    font-size: 10px;
+}
+
+
+/* КНОПКА УПРАВЛЕНИЯ */
+
+.player-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+
+.player-controls button {
+    width: 32px;
+    height: 32px;
+
+    border: 1px solid var(--yellow);
+    border-radius: 50%;
+
+    background: transparent;
+    color: var(--yellow);
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.player-controls button:hover {
+    background-color: var(--yellow);
+    color: var(--dark);
+}
+
+
+/* ГРОМКОСТЬ */
+
+.volume-container {
+    min-width: 0;
+    flex: 1;
+    max-width: 120px;
+}
+
+.volume-container span {
+    display: block;
+
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1px;
+
+    margin-bottom: 3px;
+}
+
+.volume-container input {
+    width: 100%;
+    accent-color: var(--yellow);
+    cursor: pointer;
+}
+
+.music-player audio {
+    display: none;
+}
+
+
+/* ==============================
+   10. ЛИЧНЫЙ ДНЕВНИК
+============================== */
+
+.diary-intro {
+    color: var(--muted);
+    font-style: italic;
+}
+
+
+/* ФОРМА ЗАПИСИ */
+
+.diary-form {
+    padding: 25px;
+    margin-top: 25px;
+    margin-bottom: 35px;
+
+    background-color: rgba(41, 68, 95, 0.4);
+    border: 1px solid var(--border);
+}
+
+.diary-form-label {
+    color: var(--yellow);
+    font-size: 11px;
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.diary-form label {
+    display: block;
+
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 8px;
+    margin-top: 18px;
+}
+
+
+/* ПОЛЯ ВВОДА */
+
+.diary-form input,
+.diary-form textarea {
+    display: block;
+    width: 100%;
+
+    padding: 13px;
+
+    background-color: rgba(16, 26, 41, 0.9);
+    border: 1px solid var(--border);
+
+    color: var(--text);
+    font-family: Georgia, serif;
+    font-size: 14px;
+
+    outline: none;
+}
+
+.diary-form input:focus,
+.diary-form textarea:focus {
+    border-color: var(--yellow);
+}
+
+.diary-form input::placeholder,
+.diary-form textarea::placeholder {
+    color: #8290a0;
+    opacity: 1;
+}
+
+.diary-form textarea {
+    resize: vertical;
+    min-height: 150px;
+    line-height: 1.7;
+}
+
+
+/* КНОПКА СОХРАНЕНИЯ */
+
+.diary-form button {
+    display: block;
+
+    margin-top: 20px;
+    padding: 12px 20px;
+
+    background-color: transparent;
+    border: 1px solid var(--yellow);
+
+    color: var(--yellow);
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.diary-form button:hover {
+    background-color: var(--yellow);
+    color: var(--dark);
+}
+
+.diary-hint {
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 15px;
+}
+
+
+/* АРХИВ */
+
+.diary-archive-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 20px;
+    border-bottom: 1px dashed var(--border);
+    padding-bottom: 12px;
+}
+
+.diary-archive-title h3 {
+    color: var(--yellow);
+    font-size: 15px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+.diary-archive-title span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+
+/* ПУСТОЙ АРХИВ */
+
+.diary-empty {
+    padding: 25px;
+
+    background-color: rgba(41, 68, 95, 0.35);
+
+    color: var(--muted);
+    font-size: 13px;
+    font-style: italic;
+    text-align: center;
+}
+
+
+/* ОТДЕЛЬНАЯ ЗАПИСЬ */
+
+.diary-entry {
+    margin-bottom: 18px;
+    padding: 20px;
+
+    background-color: rgba(41, 68, 95, 0.45);
+    border-left: 3px solid var(--yellow);
+}
+
+.diary-entry h3 {
+    color: var(--yellow);
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.diary-entry .entry-date {
+    color: var(--muted);
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.diary-entry .diary-content {
+    color: var(--text);
+    font-size: 14px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.8;
+}
+
+
+/* УДАЛЕНИЕ ЗАПИСИ */
+
+.diary-delete {
+    margin-top: 15px;
+    padding: 6px 12px;
+
+    background-color: transparent;
+    border: 1px solid rgba(216, 182, 106, 0.3);
+
+    color: var(--muted);
+    font-family: Georgia, serif;
+    font-size: 10px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.diary-delete:hover {
+    color: var(--yellow);
+    border-color: var(--yellow);
+}
+
+
+/* ==============================
+   11. МОИ КОЛЛЕКЦИИ
+============================== */
+
+
+/* ФОРМА ДОБАВЛЕНИЯ */
+
+.collection-form {
+    padding: 25px;
+    margin-top: 25px;
+    margin-bottom: 35px;
+
+    background-color: rgba(41, 68, 95, 0.4);
+    border: 1px solid var(--border);
+}
+
+.collection-label {
+    color: var(--yellow);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.collection-form label {
+    display: block;
+
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+
+/* ПОЛЯ */
+
+.collection-form input {
+    display: block;
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: rgba(16, 26, 41, 0.9);
+    border: 1px solid var(--border);
+
+    color: var(--text);
+    font-family: Georgia, serif;
+    font-size: 13px;
+}
+
+.collection-form input:focus {
+    outline: none;
+    border-color: var(--yellow);
+}
+
+.collection-form input[type="file"] {
+    cursor: pointer;
+}
+
+
+/* КНОПКА */
+
+.collection-form button {
+    margin-top: 20px;
+    padding: 12px 18px;
+
+    background-color: transparent;
+    border: 1px solid var(--yellow);
+
+    color: var(--yellow);
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.collection-form button:hover {
+    background-color: var(--yellow);
+    color: var(--dark);
+}
+
+.collection-hint {
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 15px;
+}
+
+
+/* ЗАГОЛОВОК АРХИВА */
+
+.collection-gallery-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+
+    border-bottom: 1px dashed var(--border);
+}
+
+.collection-gallery-heading h3 {
+    color: var(--yellow);
+    font-size: 15px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+.collection-gallery-heading span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+
+/* СЕТКА ФОТОГРАФИЙ */
+
+.collection-photos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+
+/* КАРТОЧКА */
+
+.collection-photo-card {
+    min-width: 0;
+    padding: 10px;
+
+    background-color: rgba(41, 68, 95, 0.45);
+    border: 1px solid var(--border);
+}
+
+.collection-photo-card img {
+    display: block;
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+
+    border: 1px solid var(--border);
+    filter: brightness(0.9);
+
+    transition: 0.3s;
+    cursor: zoom-in;
+}
+
+.collection-photo-card img:hover {
+    filter: brightness(1);
+}
+
+.collection-photo-caption {
+    color: var(--yellow);
+    font-size: 13px;
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+}
+
+.collection-photo-date {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+
+/* УДАЛЕНИЕ */
+
+.collection-photo-delete {
+    margin-top: 12px;
+    padding: 6px 10px;
+
+    background-color: transparent;
+    border: 1px solid var(--border);
+
+    color: var(--muted);
+    font-family: Georgia, serif;
+    font-size: 10px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.collection-photo-delete:hover {
+    color: var(--yellow);
+    border-color: var(--yellow);
+}
+
+
+/* ПУСТАЯ КОЛЛЕКЦИЯ */
+
+.collection-empty {
+    grid-column: 1 / -1;
+
+    padding: 25px;
+
+    background-color: rgba(41, 68, 95, 0.35);
+
+    color: var(--muted);
+    font-size: 13px;
+    font-style: italic;
+    text-align: center;
+}
+
+
+/* ==============================
+   12. ПРОСМОТР ФОТОГРАФИЙ
+============================== */
+
+.photo-viewer {
+    display: none;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    z-index: 99999;
+
+    background-color: rgba(5, 10, 18, 0.94);
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    padding: 50px 20px;
+}
+
+.photo-viewer.active {
+    display: flex;
+}
+
+.photo-viewer img {
+    display: block;
+
+    max-width: 90%;
+    max-height: 80vh;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    border: 1px solid var(--border);
+
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.photo-viewer p {
+    color: var(--yellow);
+    font-size: 14px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.photo-viewer-close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+
+    background: transparent;
+    border: none;
+
+    color: var(--yellow);
+    font-size: 42px;
+
+    cursor: pointer;
+}
+
+.photo-viewer-close:hover {
+    color: white;
+}
+
+
+/* ==============================
+   13. ПОДВАЛ
+============================== */
+
+footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 25px;
+
+    text-align: center;
+
+    background-color: rgba(16, 26, 41, 0.9);
+    border: 1px solid var(--border);
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+
+/* ==============================
+   14. АДАПТАЦИЯ ДЛЯ ПЛАНШЕТОВ
+============================== */
+
+@media (max-width: 900px) {
+
+    header {
+        max-width: 600px;
+    }
+
+    .media-layout {
+        gap: 15px;
+    }
+
+    .media-layout section {
+        padding: 22px;
+    }
+
+    .music-player {
+        grid-template-columns: 80px minmax(0, 1fr);
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .album-cover {
+        width: 80px;
+        height: 80px;
+    }
+
+}
+
+
+/* ==============================
+   15. АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ
+============================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .info-bar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    header {
+        max-width: 100%;
+        padding: 22px 15px;
+        text-align: center;
+    }
+
+    .site-title {
+        font-size: 27px;
+    }
+
+    .site-subtitle {
+        font-size: 11px;
+    }
+
+    .site-info {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    nav {
+        gap: 15px;
+        margin-top: 12px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .random-note p {
+        font-size: 15px;
+    }
+
+    .media-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .media-layout .gallery img {
+        height: 160px;
+    }
+
+    .diary-form {
+        padding: 17px;
+    }
+
+    .diary-archive-title {
+        align-items: flex-start;
+    }
+
+    .collection-photos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .collection-form {
+        padding: 17px;
+    }
+
+}
+
+
+/* ==============================
+   16. АДАПТАЦИЯ ДЛЯ МАЛЕНЬКИХ ТЕЛЕФОНОВ
+============================== */
+
+@media (max-width: 400px) {
+
+    .music-player {
+        grid-template-columns: 75px minmax(0, 1fr);
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .album-cover {
+        width: 75px;
+        height: 75px;
+    }
+
+    .player-info h3 {
+        font-size: 12px;
+    }
+
+    .collection-photos {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-photo-card img {
+        height: 220px;
+    }
+
+}
+#music .music-player + .music-player {
+    margin-top: 20px;
+}
